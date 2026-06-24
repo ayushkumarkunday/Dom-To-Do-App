@@ -1,0 +1,42 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+}
+
+body{
+    background: orange;
+    color: white;
+    font-family:   sans-serif;
+    padding: 20px;
+
+}
+
+
+.step{
+    background: white;
+    color: red;
+    padding: 5px 10px;
+    border-radius: 3px;
+    font-weight: bold;
+
+}
+
+.box{
+    background: #333;
+    border-radius: 20px;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+.test-box{
+    background: rgba(255,255,255,0.1);
+    padding: 15px;
+    margin-bottom: 10px;
+    border: 2px solid black;
+}
